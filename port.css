@@ -1,5 +1,5 @@
 * {
-    background-color: azure;
+    background-color:  rgb(2, 25, 14,0.5);
     padding : 0px ;
     margin  : 0px; 
 }
@@ -20,20 +20,19 @@ a{
     margin : 30px ;
 }
 
-#info{
-    display: inline ;
-}
 
 p{
-    text-align: center;
+    text-align: left;
     color : white;
     background-color: rgb(2, 25, 14);
     border-color:red;
     border-radius: 10px;
     padding: 50px;
-    margin-top: 10px;
-    margin-left: 350px;
-    margin-right: 350px;
+    height: 200px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 700px;
+    display: inline-block;
    
 }
 .about{
@@ -46,9 +45,14 @@ p{
     padding: 50px;
     height : 200px;
     width: 300px;
-    /* margin-top:5px;
-    margin-left: 10px;
-    margin-right: 90px; */
-    margin : 15px;
+    margin-left : 700px;
+    margin-right: 20px;
+    display: inline-block;
 }
 
+footer{
+    background-color: rgb(2, 25, 14);
+    padding : 25px;
+    text-align : center;
+    margin-top: 20px;
+}
