@@ -1,0 +1,16 @@
+* {
+    margin : 0 px;
+    padding : 0px;
+
+}
+
+#info{
+    background-color: black;
+    color : white;
+    text-align: center;
+    width : 800px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-left: 350px;
+    margin-right: 350px;
+}

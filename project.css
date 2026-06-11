@@ -1,0 +1,21 @@
+* {
+    background-color: aliceblue;
+    margin : 0px;
+    padding : 0px;
+}
+
+#Navbar {
+    background-color: rgb(2, 25, 14);
+    padding : 25px;
+    text-align : center;
+}
+
+a{ 
+    font-family :segoe UI;
+    font-size : 15px;
+    color :  orange;
+    background-color: rgb(2, 25, 14);
+    text-decoration : none;
+    padding : 1px;
+    margin : 30px ;
+}

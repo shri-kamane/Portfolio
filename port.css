@@ -1,0 +1,54 @@
+* {
+    background-color: azure;
+    padding : 0px ;
+    margin  : 0px; 
+}
+
+#Navbar {
+    background-color: rgb(2, 25, 14);
+    padding : 25px;
+    text-align : center;
+}
+
+a{ 
+    font-family :segoe UI;
+    font-size : 15px;
+    color :  orange;
+    background-color: rgb(2, 25, 14);
+    text-decoration : none;
+    padding : 1px;
+    margin : 30px ;
+}
+
+#info{
+    display: inline ;
+}
+
+p{
+    text-align: center;
+    color : white;
+    background-color: rgb(2, 25, 14);
+    border-color:red;
+    border-radius: 10px;
+    padding: 50px;
+    margin-top: 10px;
+    margin-left: 350px;
+    margin-right: 350px;
+   
+}
+.about{
+    text-align: left;
+    color : white;
+    font-size: 15px;
+    background-color: rgb(2, 25, 14);
+    border-color:red solid;
+    border-radius: 10px;
+    padding: 50px;
+    height : 200px;
+    width: 300px;
+    /* margin-top:5px;
+    margin-left: 10px;
+    margin-right: 90px; */
+    margin : 15px;
+}
+
