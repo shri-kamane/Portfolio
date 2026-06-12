@@ -1,0 +1,17 @@
+
+#content {
+    text-align: center;
+    background-color: rgb(174, 0, 44);
+    color: aliceblue;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+}
+
+#about{
+    text-align: center; 
+    background-color: rgb(174, 0, 44);
+    color: aliceblue;
+    margin: 5px 25px 25px 650px;
+    padding: 25px;
+}

@@ -1,58 +1,66 @@
 * {
-    background-color:  rgb(2, 25, 14,0.5);
+   background:#0f172a;
     padding : 0px ;
     margin  : 0px; 
 }
 
+
+
 #Navbar {
-    background-color: rgb(2, 25, 14);
-    padding : 25px;
-    text-align : center;
+    background:#1e293b;
+    padding : 30px;
 }
 
-a{ 
-    font-family :segoe UI;
-    font-size : 15px;
-    color :  orange;
-    background-color: rgb(2, 25, 14);
+#heading-2{
+    color: azure;
+    text-align: center;
+    margin-top: 15px;
+    font-family: Cambria;
+}
+
+#heading-3{
+    color :azure;
+    text-align: center;
+    font-family:Tahoma, Geneva, Verdana, sans-serif;
+}
+a{
+    margin-left : 300px;
+    font-family :Cochin;
+    font-size : 18px;
+    color :azure ;
+    background:#1e293b;
     text-decoration : none;
     padding : 1px;
-    margin : 30px ;
-}
-.hit{
-    text-align: left;
-    color : white;
-    background-color: rgb(2, 25, 14);
-    border-color:red;
-    border-radius: 10px;
-    padding: 50px;
-    height: 200px;
-    margin : 20px;
+    margin : 0 15px ;
 }
 
-#content{
-    display:inline-block;
+#logo{
+    margin-left:10px;
+    margin-right: 600px;
+    font-size: 30px;
+    font-style: bold;
 }
-.about{
-    display:inline-block;
-    text-align: left;
-    color : white;
-    font-size: 15px;
-    background-color: rgb(2, 25, 14);
-    padding: 50px 50px 10px 50px ;
-    height : 200px;
+#content {
+    text-align: center;
+    background:#1e293b;
+    color:aliceblue;
+    margin: 30px 25px 25px 25px;
+    padding: 25px;
     display: inline-block;
-    width: 300px; 
-    margin : 20px;
 }
 
-p{
-    display: inline-block;
+#about{
+    text-align: center; 
+    background:#1e293b;
+    color:  rgb(255, 165, 0);
+    margin: 5px 25px 25px 650px;
+    padding: 25px;
 }
 
 footer{
     background-color: rgb(2, 25, 14);
-    padding : 25px;
+    color: bisque;
+    padding : 50px;
     text-align : center;
     margin-top: 20px;
 }
