@@ -34,32 +34,77 @@ a{
 }
 
 #logo{
+    color: cornflowerblue;
     margin-left:10px;
     margin-right: 600px;
     font-size: 30px;
     font-style: bold;
 }
-#content {
-    text-align: center;
+.content_id{
+    text-align: left;
     background:#1e293b;
-    color:aliceblue;
+    color:rgb(255, 255, 255);
     margin: 30px 25px 25px 25px;
-    padding: 25px;
+    padding: 15px;
+    display: inline-block;
+    border-radius: 15px;
+}
+.content {
+    text-align: left;
+    background:#1e293b;
+    color:rgb(255, 255, 255);
+    margin: 30px 25px 25px 25px;
+    padding: 15px;
     display: inline-block;
 }
 
-#about{
-    text-align: center; 
+#about_heading{
+    color: cornflowerblue;
+    background-color:#1e293b;
+    font-family: 'Segoe UI';
+    font-size: 30px;
+    text-align: left;
+    margin-left: 40px;
+    margin-bottom: -30px;
+}
+
+#ab_div {
+    border-radius: 15px;
     background:#1e293b;
     color:  rgb(255, 165, 0);
     margin: 5px 25px 25px 650px;
-    padding: 25px;
+    padding: 10px;
+}
+
+.about{
+    text-align: left; 
+    background:#1e293b;
+    color:  rgb(255, 255, 255);
+    padding:10px 10px 10px 50px ;
+}
+
+#ach_heading{
+    color: cornflowerblue;
+    font-family: 'Segoe UI';
+    font-size: 30px;
+    text-align: left; 
+    background:#1e293b;
+    padding:10px 10px 10px 50px ;
+    margin-bottom: -7px;
 }
 
 footer{
-    background-color: rgb(2, 25, 14);
+    background-color:#000000;
     color: bisque;
     padding : 50px;
     text-align : center;
     margin-top: 20px;
+}
+
+#foot{
+    background-color:#000000;
+}
+
+#contact-h3{
+    background-color:#000000;
 }
