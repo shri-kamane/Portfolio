@@ -2,29 +2,31 @@
    background:#0f172a;
     padding : 0px ;
     margin  : 0px; 
+        font-family:Arial, sans-serif;
 }
-
-
 
 #Navbar {
     background:#1e293b;
-    padding : 30px;
+    padding : 25px;
+    width:10000px;
+    position: fixed;
+    margin: 1px 0px 0px 0px
 }
 
 #heading-2{
     color: azure;
     text-align: center;
-    margin-top: 15px;
-    font-family: Cambria;
+    margin-top: 0px;
+    margin-bottom: 6px;
 }
 
 #heading-3{
     color :azure;
     text-align: center;
 }
+
 a{
     margin-left : 300px;
-    font-family :Cochin;
     font-size : 18px;
     color :azure ;
     background:#1e293b;
@@ -44,7 +46,7 @@ a{
     text-align: left;
     background:#1e293b;
     color:rgb(255, 255, 255);
-    margin: 30px 25px 25px 25px;
+    margin: 50px 25px 25px 25px;
     padding: 15px;
     display: inline-block;
     border-radius: 15px;
