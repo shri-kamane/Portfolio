@@ -1,34 +1,171 @@
 * {
-    background-color: aliceblue;
-    margin : 0px;
-    padding : 0px;
+   background:#0f172a;
+    padding : 0px ;
+    margin  : 0px; 
+        font-family:Arial, sans-serif;
 }
 
+body {
+    padding-top : 110px;
+}
 #Navbar {
-    background-color: rgb(2, 25, 14);
+    background:#1e293b;
     padding : 25px;
-    text-align : center;
+    width:100%;
+    position: fixed;
+    top :  0;
+    left : 0;
+    z-index : 999;
+    margin: 0px;
 }
-
-a{ 
-    font-family :segoe UI;
-    font-size : 15px;
-    color :  orange;
-    background-color: rgb(2, 25, 14);
+a{
+    margin-left : 300px;
+    font-size : 18px;
+    color :azure ;
+    background:#1e293b;
     text-decoration : none;
     padding : 1px;
-    margin : 30px ;
+    margin : 0 15px ;
 }
 
-#Marks{
+#logo{
+    color: cornflowerblue;
+    margin-left:10px;
+    margin-right: 600px;
+    font-size: 30px;
+    font-style: bold;
+}
+
+#Heading_title{
+    text-align: center;
+    color: cornflowerblue;
+    margin-top : 25px;
+    margin-bottom: 5px;
+}
+
+b{
+    background-color: #1e293b;
+}
+.card{
     text-align: center;
     color : white;
-    background-color: rgb(2, 25, 14);
+    background-color: #1e293b;
     border-color:rgb(17, 149, 226);
     border-width: 30px;
     border-radius: 10px;
-    padding: 50px;
-    margin-top: 100px;
-    margin-left: 350px;
-    margin-right: 350px;
+    padding: 25px;
+    margin-top: 40px;
+    margin-left: 500px;
+    margin-right: 500px;
 }
+
+.card_info{
+    background-color:#1e293b;
+}
+
+#clg_name{ 
+    color :darkorange;
+}
+#sch_name{
+    color : darkorange
+}
+
+#title_card1{
+    color: cornflowerblue;
+}
+#title_card2{
+    color: cornflowerblue;
+}
+/* 
+* {
+    background: #0f172a;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#Navbar {
+    background: #1e293b;
+    padding: 25px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+#Navbar a {
+    color: azure;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 15px;
+    background: #1e293b;
+}
+
+#logo {
+    color: cornflowerblue;
+    font-size: 26px;
+    margin-right: 600px;
+    background: #1e293b;
+}
+
+body {
+    padding-top: 90px;
+}
+
+#edu-heading {
+    color: cornflowerblue;
+    text-align: center;
+    font-size: 32px;
+    margin: 30px 0 20px 0;
+    background: transparent;
+}
+
+#edu-container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    background: transparent;
+}
+
+.edu-card {
+    background: #1e293b;
+    border-radius: 15px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.edu-card h3 {
+    color: cornflowerblue;
+    font-size: 22px;
+    margin-bottom: 6px;
+    background: #1e293b;
+}
+
+.edu-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 15px;
+    background: #1e293b;
+}
+
+.marks {
+    color: rgb(255, 165, 0);
+    font-size: 22px;
+    font-weight: bold;
+    background: #1e293b;
+}
+
+.sem-list {
+    background: #1e293b;
+}
+
+.sem {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #334155;
+    color: white;
+    background: #1e293b;
+} */
